@@ -1,4 +1,4 @@
--- obfuscated :: tRyihBYLrnDICEU
+-- obfuscated :: tRyihBYLrnDICEUd
 local function _jRUyqKposCYxZKs(t,k)
 	local a={}
 	for i=1,#t do a[i]=string.char((t[i]-k)%256) end
